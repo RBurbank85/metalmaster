@@ -1,0 +1,7 @@
+{
+  "name": "@metalmaster/compiler",
+  "version": "1.0.0",
+  "private": true,
+  "description": "MetalMaster multi-language compiler pipeline",
+  "type": "module"
+}

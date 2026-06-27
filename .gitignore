@@ -1,0 +1,61 @@
+# Dependencies
+node_modules/
+PLAN.md
+PATCH.diff
+# Build outputs
+dist/
+build/
+.next/
+out/
+.expo/
+
+# Coverage
+coverage/
+.nyc_output/
+
+# Logs
+*.log
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*
+
+# Environment
+.env
+.env.local
+.env.*.local
+.env.production
+
+# OS / IDE
+.DS_Store
+.idea/
+.vscode/
+*.swp
+*.swo
+*~
+
+# Platform tooling
+.vercel/
+.netlify
+
+# Mobile
+ios/
+android/
+
+# Local artifacts / project-specific
+dev-notes/
+.zencoder/
+*.code-workspace
+New folder/
+-p/
+ldocs/
+lending docs/
+metalmaster-video-pipeline/
+venv/
+.venv_audio/
+.venv_basic_pitch/
+REPLACEMENTS.TXT
+.prettierignore
+.prettierrc
+CP_575_B.pdf
+packages/web/public/IMG_4521.MOV
+alphatab/alphaTab-1.6.3.zip

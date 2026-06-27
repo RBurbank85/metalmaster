@@ -1,0 +1,6 @@
+{
+  "name": "@metalmaster/kotlin",
+  "version": "1.0.0",
+  "private": true,
+  "description": "MetalMaster JVM integration (alphaTab Kotlin bindings)"
+}

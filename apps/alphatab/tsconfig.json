@@ -1,0 +1,42 @@
+{
+    "extends": "../../tsconfig.base.json",
+    "compilerOptions": {
+        "moduleResolution": "Bundler",
+        "target": "ES2020",
+        "module": "ES2020",
+        "lib": ["ES2015", "ES2016", "ES2017", "ES2021", "es2022.regexp", "es2022.error", "ES2024.Promise", "DOM", "DOM.Iterable"],
+        "isolatedModules": true,
+        "moduleDetection": "force",
+        "noEmit": true,
+
+        "strict": true,
+        "allowSyntheticDefaultImports": true,
+        "strictNullChecks": true,
+        "strictPropertyInitialization": true,
+        "emitDecoratorMetadata": false,
+        "noImplicitAny": true,
+        "noImplicitThis": true,
+        "noImplicitReturns": true,
+        "noUnusedLocals": true,
+        "noImplicitOverride": true,
+        "baseUrl": ".",
+        "paths": {
+            "@core/*": ["../../packages/core/*"],
+            "@compiler/*": ["../../packages/compiler/*"],
+            "@src/*": ["../../packages/core/*"],
+            "@test/*": ["test/*"]
+        },
+        "typeRoots": ["./types/", "./node_modules/@types"]
+    },
+    "include": [
+        "../../packages/core",
+        "../../packages/compiler",
+        "test",
+        "playground",
+        "playground-template",
+        "vite.config.ts",
+        "vite.plugin.server.ts",
+        "vite.plugin.dts.ts"
+    ],
+    "exclude": ["**/node_modules"]
+}

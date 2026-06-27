@@ -1,0 +1,12 @@
+{
+  "name": "@metalmaster/core",
+  "version": "1.0.0",
+  "private": true,
+  "description": "MetalMaster core runtime (alphaTab engine)",
+  "type": "module",
+  "main": "alphaTab.main.ts",
+  "exports": {
+    ".": "./alphaTab.main.ts",
+    "./*": "./*"
+  }
+}

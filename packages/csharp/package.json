@@ -1,0 +1,6 @@
+{
+  "name": "@metalmaster/csharp",
+  "version": "1.0.0",
+  "private": true,
+  "description": "MetalMaster .NET integration (alphaTab C# bindings)"
+}
