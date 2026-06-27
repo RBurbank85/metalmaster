@@ -14,7 +14,7 @@ Use this checklist when pushing MetalMaster to a fresh GitHub organization or us
    git submodule update --init --recursive
    ```
 
-3. **Replace placeholder** — Update `YOUR_ORG` in `README.md` with your new GitHub username or org.
+3. **Replace placeholder** — Update `RBurbank85` in `README.md` with your new GitHub username or org.
 
 ## Create the remote repository
 
@@ -29,7 +29,7 @@ If this repo already has a clean `main` branch with no old remote:
 
 ```bash
 cd metalmaster
-git remote add origin https://github.com/YOUR_ORG/metalmaster.git
+git remote add origin https://github.com/RBurbank85/metalmaster.git
 git push -u origin main
 ```
 
@@ -42,7 +42,7 @@ git add -A
 git commit -m "Initial commit: MetalMaster monorepo"
 git branch -M main
 git remote remove origin   # only if old remote exists
-git remote add origin https://github.com/YOUR_ORG/metalmaster.git
+git remote add origin https://github.com/RBurbank85/metalmaster.git
 git push -u origin main
 ```
 

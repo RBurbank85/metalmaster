@@ -40,7 +40,7 @@ metalmaster/
 ## Getting Started
 
 ```bash
-git clone https://github.com/YOUR_ORG/metalmaster.git
+git clone https://github.com/RBurbank85/metalmaster.git
 cd metalmaster
 yarn install
 yarn build
